@@ -9,12 +9,12 @@
   },
   "hero": {
     "greeting": "Hi, I'm Jamil Ur Rehman Ahmadzai",
-    "title": "Fullstack",
-    "titleHighlight": "Developer",
-    "description": "Building high-performance React 19 frontends and scalable .NET 9 backend systems.",
+    "title": "Full-Stack",
+    "titleHighlight": "Software Engineer",
+    "description": "Building React and TypeScript applications and backend services with PHP/Symfony, MongoDB, and .NET.",
     "contactButton": "Contact Me",
     "downloadCV": "Download CV",
-    "stackTooltip": "My primary development stack"
+    "stackTooltip": "My primary engineering stack"
   },
   "experience": {
     "title": "Professional Experience",
@@ -22,16 +22,17 @@
     "year_other": "years",
     "month_one": "month",
     "month_other": "months",
-    "subtitle": "4+ years building scalable full-stack applications",
-    "view_full_cv": "View Full CV →"
+    "subtitle": "4+ years building production frontend and full-stack systems",
+    "view_full_cv": "Download Full-Stack CV →",
+    "view_frontend_cv": "Download Frontend CV →"
   },
   "skills": {
     "title": "Technical Skills",
-    "subtitle": "Technologies I work with"
+    "subtitle": "Evidence-backed technologies used across production work"
   },
   "projects": {
     "title": "Featured Projects",
-    "subtitle": "Systems built at scale in production environments",
+    "subtitle": "Selected production work across fleet, telematics, service, data, and access workflows",
     "internalProject": "Enterprise Platform",
     "features": "Key Technical Solutions",
     "techStack": "Core Infrastructure",

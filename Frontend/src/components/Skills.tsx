@@ -91,7 +91,7 @@ export const Skills = () => {
       try {
         const data = await getSkills(i18n.language);
         setSkills(data || []);
-      } catch (error) {
+      } catch {
         // Failed silently
       }
     };
@@ -114,15 +114,15 @@ export const Skills = () => {
       );
     }
 
-    // Sort: Expert -> Advanced -> Others
-    const proficiencyOrder: Record<string, number> = {
-      Expert: 0,
-      Advanced: 1,
+    const tierOrder: Record<string, number> = {
+      Primary: 0,
+      Supporting: 1,
+      Specialized: 2,
     };
 
     return result.sort((a, b) => {
-      const orderA = proficiencyOrder[a.proficiency || ""] ?? 99;
-      const orderB = proficiencyOrder[b.proficiency || ""] ?? 99;
+      const orderA = tierOrder[a.tier || ""] ?? 99;
+      const orderB = tierOrder[b.tier || ""] ?? 99;
       return orderA - orderB;
     });
   }, [skills, activeTab, searchQuery]);
@@ -333,7 +333,7 @@ export const Skills = () => {
                           cursor: "pointer",
                         }}
                       >
-                        {/* Proficiency Badge */}
+                        {/* Evidence-oriented role badge */}
                         <Box
                           sx={{
                             position: "absolute",
@@ -343,38 +343,39 @@ export const Skills = () => {
                           }}
                         >
                           <Chip
-                            label={skill.proficiency || "Daily"}
+                            label={
+                              skill.tier === "Primary"
+                                ? "Core"
+                                : skill.tier === "Supporting"
+                                  ? "Supporting"
+                                  : "Applied"
+                            }
                             size="small"
                             sx={{
                               height: "20px",
                               fontSize: "0.6rem",
                               fontWeight: 900,
                               bgcolor:
-                                skill.proficiency === "Expert"
+                                skill.tier === "Primary"
                                   ? isDark
-                                    ? "#8b5cf6"
-                                    : "#7c3aed" // Premium Violet for Expert
-                                  : skill.proficiency === "Advanced"
-                                    ? accentColor // Cyan Theme Color for Advanced
+                                    ? "#0f766e"
+                                    : "#0d9488"
+                                  : skill.tier === "Supporting"
+                                    ? accentColor
                                     : isDark
                                       ? "#334155"
-                                      : "#e2e8f0", // Grey for others
+                                      : "#e2e8f0",
                               color:
-                                skill.proficiency === "Expert" ||
-                                skill.proficiency === "Advanced"
+                                skill.tier === "Primary" ||
+                                skill.tier === "Supporting"
                                   ? "#fff"
                                   : "text.secondary",
                               border: "2px solid",
                               borderColor: isDark ? "#020617" : "#f8fafc",
                               boxShadow:
-                                skill.proficiency === "Expert" ||
-                                skill.proficiency === "Advanced"
-                                  ? `0 4px 10px ${alpha(
-                                      skill.proficiency === "Expert"
-                                        ? "#8b5cf6"
-                                        : accentColor,
-                                      0.4,
-                                    )}`
+                                skill.tier === "Primary" ||
+                                skill.tier === "Supporting"
+                                  ? `0 4px 10px ${alpha(accentColor, 0.35)}`
                                   : "none",
                             }}
                           />

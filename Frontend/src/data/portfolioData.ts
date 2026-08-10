@@ -23,13 +23,12 @@ export const portfolioData: {
         period: "01/2026 - 04/2026",
         location: "Darmstadt, Germany",
         description: [
-          "Improved API response times through strategic Redis caching and OData query optimization.",
-          "Architected a modular micro-frontend system using React 19 and Vite, streamlining build and deployment workflows.",
-          "Engineered high-performance .NET 9.0 APIs serving enterprise telemetry data with consistently low latency.",
-          "Built robust event-driven workflows with RabbitMQ, ensuring reliable execution of mission-critical background tasks.",
-          "Enforced full-stack type safety across multiple modules using TypeScript and C# shared data contracts."
+          "Architected modular microfrontend applications using React 19, TypeScript, Vite, Module Federation, and Syncfusion EJ2, including shared UI and logging libraries.",
+          "Developed C#/.NET 9 OData API features using Entity Framework Core and PostgreSQL, maintaining type-safe contracts with React applications.",
+          "Implemented asynchronous processing and event-driven communication using RabbitMQ, Redis, and .NET Hosted Services.",
+          "Designed data-intensive interfaces with TanStack Query, TanStack Form, data grids, maps, and visualizations for fleet and telematics workflows."
         ],
-        techStack: ["React 19", "Vite", ".NET 9.0", "C#", "TypeScript", "Micro-frontends", "RabbitMQ", "PostgreSQL", "Redis"]
+        techStack: ["React 19", "TypeScript", "Vite", "Module Federation", "Syncfusion EJ2", "C#", ".NET 9", "OData", "Entity Framework Core", "PostgreSQL", "RabbitMQ", "Redis"]
       },
       {
         id: 2,
@@ -37,79 +36,80 @@ export const portfolioData: {
         company: "OCTRION GmbH (formerly KOCO Solutions)",
         period: "01/2023 - 12/2025",
         location: "Darmstadt, Germany",
-        techStack: ["React 18", "TypeScript", "Material UI", "Redux Toolkit", "Symfony (PHP)", "Ag-Grid", "ApexCharts", "Leaflet GIS", "Docker"],
+        techStack: ["React 18", "TypeScript", "Material UI", "Redux Toolkit", "PHP", "Symfony", "Doctrine MongoDB ODM", "MongoDB", "AG Grid", "ApexCharts", "Leaflet", "Docker"],
         description: [
-          "Maintained a dynamic frontend using React 18, Material UI, and Redux Toolkit for efficient state management and UI consistency.",
-          "Collaborated on a Symfony (PHP) backend using Doctrine ORM to handle data persistence and support RESTful API services.",
-          "Managed secure authentication and user access flows using OAuth2, JWT, and Google 2FA.",
-          "Worked with advanced data visualization and mapping tools including Ag-Grid, ApexCharts, and Leaflet GIS.",
-          "Utilized Docker-based containerization with Nginx and RabbitMQ to ensure stable and consistent development environments."
+          "Delivered React 18 and TypeScript applications using Material UI and Redux Toolkit for fleet, telematics, service, analytics, and administration workflows.",
+          "Developed and maintained PHP/Symfony services using Doctrine MongoDB ODM and MongoDB for document persistence and integrated REST APIs.",
+          "Implemented secure authentication and authorization using OAuth 2.0, JWT, and email-based two-factor authentication (OTP).",
+          "Engineered live vehicle tracking, geofencing, heatmap, and route analysis features using Leaflet, AG Grid, and ApexCharts.",
+          "Supported Docker/Nginx environments, CI/CD workflows, automated testing, and production issue resolution."
         ]
       },
       {
         id: 3,
-        role: "Frontend Developer (Werkstudent)",
-        company: "Vedioboost GmbH",
-        period: "08/2021 - 08/2022",
+        role: "Frontend Developer (Working Student)",
+        company: "Videoboost",
+        period: "08/2021 - 09/2022",
         location: "Darmstadt, Germany",
-        techStack: ["React", "TypeScript", "Next.js", "Material UI", "SCSS", "GitHub"],
+        techStack: ["React", "TypeScript", "Next.js", "Material UI", "HTML", "SCSS", "CSS", "GitHub"],
         description: [
-          "Developed a web application in React (TypeScript), building reusable components and managing application state.",
-          "Improved user interface design and user experience across key application flows.",
-          "Implemented new features and refined existing functionality based on product requirements.",
-          "Worked with ReactJS, TypeScript, Next.js, HTML, SCSS, CSS, Material UI and GitHub."
+          "Enhanced a React and TypeScript web application using Next.js, Material UI, SCSS, HTML, and CSS.",
+          "Delivered new features, refactored existing components, and resolved frontend defects.",
+          "Improved UI consistency and the overall user experience."
         ]
       },
       {
         id: 4,
-        role: "Frontend Developer - Internship",
-        company: "Jomigo Gmbh",
+        role: "Frontend Developer Intern",
+        company: "Jomigo",
         period: "06/2021 - 08/2021",
         location: "Berlin, Germany",
         description: [
-          "Implemented new features on the company's customer-facing website.",
-          "Identified and resolved frontend bugs, improving overall stability.",
-          "Configured authorization cookie handling for user session management."
+          "Delivered new features for the company website and resolved frontend defects.",
+          "Added cookie-based authentication and session handling."
         ],
-        techStack: ["Frontend Development", "Bug Fixing", "Authorization"]
+        techStack: ["React", "JavaScript", "Cookie Authentication", "Session Handling"]
       },
       {
         id: 5,
-        role: "Web Developer - Internship",
+        role: "Web Developer Intern",
         company: "Next Web Lines, Web and Design Solutions",
         period: "06/2016 - 08/2016",
         location: "Islamabad, Pakistan",
         description: [
-          "Worked with React, JavaScript, HTML, SCSS, CSS, GitHub and MongoDB."
+          "Built web features with React, JavaScript, HTML, SCSS/CSS, Git, and MongoDB."
         ],
-        techStack: ["React", "JavaScript", "MongoDB", "SCSS"]
+        techStack: ["React", "JavaScript", "HTML", "SCSS/CSS", "Git", "MongoDB"]
       }
     ],
     skills: [
-      { id: 1, name: "React 19", category: "Application Layer", iconName: "FaReact", tier: "Primary", proficiency: "Expert", yearsOfExperience: 5, usageContext: "Core framework for high-performance micro-frontends." },
-      { id: 2, name: "Next.js", category: "Application Layer", iconName: "SiNextdotjs", tier: "Primary", proficiency: "Expert", yearsOfExperience: 4, usageContext: "SSR/ISR for SEO-critical enterprise applications." },
-      { id: 3, name: "TypeScript", category: "Application Layer", iconName: "SiTypescript", tier: "Primary", proficiency: "Expert", yearsOfExperience: 5, usageContext: "Strict typing across full-stack architectures." },
-      { id: 4, name: "Redux Toolkit", category: "Application Layer", iconName: "SiRedux", tier: "Supporting", proficiency: "Expert", yearsOfExperience: 4, usageContext: "Complex global state orchestration." },
-      { id: 5, name: "Tailwind", category: "Application Layer", iconName: "SiTailwindcss", tier: "Supporting", proficiency: "Expert", yearsOfExperience: 3, usageContext: "Rapid UI development with utility-first CSS." },
-      { id: 6, name: "Material UI", category: "Application Layer", iconName: "SiMui", tier: "Specialized", proficiency: "Expert", yearsOfExperience: 4, usageContext: "Custom theme engineering and component libraries." },
-      { id: 7, name: "Framer Motion", category: "Application Layer", iconName: "SiFramer", tier: "Specialized", proficiency: "Expert", yearsOfExperience: 2, usageContext: "High-end production animations." },
-      { id: 8, name: "C#", category: "Backend & APIs", iconName: "SiCsharp", tier: "Primary", proficiency: "Expert", yearsOfExperience: 8, usageContext: "Main language for robust enterprise backends." },
-      { id: 9, name: ".NET 9.0", category: "Backend & APIs", iconName: "SiDotnet", tier: "Primary", proficiency: "Expert", yearsOfExperience: 6, usageContext: "Architecting scalable web APIs and services." },
-      { id: 10, name: "Symfony", category: "Backend & APIs", iconName: "SiSymfony", tier: "Supporting", proficiency: "Advanced", yearsOfExperience: 3, usageContext: "PHP-based enterprise service development." },
-      { id: 11, name: "PostgreSQL", category: "Data & Messaging", iconName: "SiPostgresql", tier: "Primary", proficiency: "Expert", yearsOfExperience: 5, usageContext: "Relational modeling and performance tuning." },
-      { id: 12, name: "RabbitMQ", category: "Data & Messaging", iconName: "SiRabbitmq", tier: "Primary", proficiency: "Advanced", yearsOfExperience: 3, usageContext: "Message-driven asynchronous architectures." },
-      { id: 13, name: "Redis", category: "Data & Messaging", iconName: "SiRedis", tier: "Supporting", proficiency: "Advanced", yearsOfExperience: 3, usageContext: "Distributed caching and real-time locking." },
-      { id: 14, name: "Syncfusion", category: "Application Layer", iconName: "Syncfusion", tier: "Specialized", proficiency: "Expert", yearsOfExperience: 3, usageContext: "Complex enterprise data grids and charts." },
-      { id: 15, name: "Leaflet GIS", category: "Application Layer", iconName: "SiLeaflet", tier: "Specialized", proficiency: "Advanced", yearsOfExperience: 3, usageContext: "Custom interactive mapping solutions." },
-      { id: 16, name: "Docker", category: "Infrastructure", iconName: "FaDocker", tier: "Primary", proficiency: "Advanced", yearsOfExperience: 4, usageContext: "Containerization and local dev orchestration." },
-      { id: 17, name: "Nginx", category: "Infrastructure", iconName: "SiNginx", tier: "Supporting", proficiency: "Advanced", yearsOfExperience: 3, usageContext: "Reverse proxying and load balancing." },
-      { id: 18, name: "Git/GitHub", category: "Infrastructure", iconName: "FaGitAlt", tier: "Primary", proficiency: "Expert", yearsOfExperience: 8, usageContext: "CI/CD and collaborative development workflows." }
+      { id: 1, name: "React 18/19", category: "Application Layer", iconName: "FaReact", tier: "Primary", usageContext: "Production interfaces, reusable component systems, and microfrontends." },
+      { id: 2, name: "TypeScript", category: "Application Layer", iconName: "SiTypescript", tier: "Primary", usageContext: "Type-safe frontend architecture and contracts with backend APIs." },
+      { id: 3, name: "JavaScript", category: "Application Layer", iconName: "FaJs", tier: "Primary", usageContext: "Core language across frontend applications and web features." },
+      { id: 4, name: "Redux Toolkit", category: "Application Layer", iconName: "SiRedux", tier: "Primary", usageContext: "Client-side state management for complex fleet and administration workflows." },
+      { id: 5, name: "TanStack Query & Form", category: "Application Layer", iconName: "FaReact", tier: "Supporting", usageContext: "Server-state, data fetching, caching, and form workflows." },
+      { id: 6, name: "Vite & Module Federation", category: "Application Layer", iconName: "SiVite", tier: "Supporting", usageContext: "Modular React 19 microfrontend delivery." },
+      { id: 7, name: "Material UI", category: "Application Layer", iconName: "SiMui", tier: "Supporting", usageContext: "Reusable interfaces, theming, and enterprise workflows." },
+      { id: 8, name: "Next.js", category: "Application Layer", iconName: "SiNextdotjs", tier: "Supporting", usageContext: "React application development during the Videoboost role." },
+      { id: 9, name: "Syncfusion EJ2", category: "Application Layer", iconName: "Syncfusion", tier: "Supporting", usageContext: "Data-intensive grids and enterprise UI components." },
+      { id: 10, name: "Leaflet, AG Grid & ApexCharts", category: "Application Layer", iconName: "SiLeaflet", tier: "Specialized", usageContext: "Tracking, geofencing, heatmaps, route analysis, and visualization." },
+      { id: 11, name: "PHP & Symfony", category: "Backend & APIs", iconName: "SiSymfony", tier: "Primary", usageContext: "REST services and backend workflows supporting React applications." },
+      { id: 12, name: "Doctrine MongoDB ODM", category: "Backend & APIs", iconName: "SiMongodb", tier: "Primary", usageContext: "Document persistence for PHP/Symfony services." },
+      { id: 13, name: "C# & .NET 9", category: "Backend & APIs", iconName: "SiCsharp", tier: "Supporting", usageContext: "OData API features, hosted services, and type-safe React integration." },
+      { id: 14, name: "Entity Framework Core", category: "Backend & APIs", iconName: "SiDotnet", tier: "Supporting", usageContext: "PostgreSQL persistence for .NET API features." },
+      { id: 15, name: "REST & OData APIs", category: "Backend & APIs", iconName: "SiDotnet", tier: "Primary", usageContext: "API integration and backend feature delivery across PHP and .NET." },
+      { id: 16, name: "MongoDB", category: "Data & Messaging", iconName: "SiMongodb", tier: "Primary", usageContext: "Document storage for fleet and telematics services." },
+      { id: 17, name: "PostgreSQL", category: "Data & Messaging", iconName: "SiPostgresql", tier: "Supporting", usageContext: "Relational persistence for .NET services." },
+      { id: 18, name: "RabbitMQ", category: "Data & Messaging", iconName: "SiRabbitmq", tier: "Supporting", usageContext: "Asynchronous and event-driven processing." },
+      { id: 19, name: "Redis", category: "Data & Messaging", iconName: "SiRedis", tier: "Supporting", usageContext: "Caching and background-processing support." },
+      { id: 20, name: "Git & CI/CD", category: "Infrastructure", iconName: "FaGitAlt", tier: "Primary", usageContext: "Collaborative delivery, automated workflows, and production support." },
+      { id: 21, name: "Docker & Nginx", category: "Infrastructure", iconName: "FaDocker", tier: "Supporting", usageContext: "Consistent development and deployment environments." }
     ],
     education: [
       {
         id: 1,
         degree: "Master of Science in Computer Science",
-        institution: "University Of Paderborn",
+        institution: "University of Paderborn",
         period: "03/2020 - Present",
         location: "Paderborn, Germany",
         focus: "AI Systems, Intelligent Embedded Systems & Software Quality",
@@ -127,7 +127,7 @@ export const portfolioData: {
         id: 2,
         degree: "Bachelor of Software Engineering",
         institution: "Bahria University Islamabad",
-        period: "09/2012 - 09/2016",
+        period: "09/2012 - 07/2016",
         location: "Islamabad, Pakistan",
         focus: "Software Design & Architecture, Formal Methods, Real-time Systems",
         description: "Graduated with CGPA 3.06/4.00. Completed 134 credit hours with core expertise in high-concurrency systems and architectural patterns.",
@@ -137,77 +137,77 @@ export const portfolioData: {
     projects: [
       {
         id: 1,
-        title: "Vehicle Cockpit & Live Telemetry Dashboard",
-        organization: "OCTRION GmbH",
-        description: "Real-time telemetry cockpit for diverse fleets with conditional widget rendering and role-based access control.",
-        architectureDescription: "React / Redux Toolkit | ApexCharts | Leaflet | Framer Motion",
-        architectureImpact: "Consolidated heterogeneous telemetry data into an adaptive interface, providing unified operational visibility across vehicle types.",
+        title: "Fleet Telemetry & Vehicle Cockpit",
+        organization: "OCTRION / KOCO",
+        description: "A data-intensive fleet interface for vehicle status, telemetry, and role-aware operational views.",
+        architectureDescription: "React | TypeScript | Redux Toolkit | ApexCharts | Leaflet | Material UI",
+        architectureImpact: "Brought vehicle-specific telemetry into reusable dashboards that support day-to-day fleet monitoring.",
         features: [
-          "Adaptive Widget Grid: Dynamic rendering of specific telemetry (Fuel, Battery, Hydraulic) based on vehicle type and permissions.",
-          "Live Telemetry Cards: Real-time status for connectivity, GPS location, and health summaries with Red/Yellow/Green indicators.",
-          "ApexCharts Sparklines: High-speed charts for mileage, fuel consumption, and energy fill levels with historical signal history."
+          "Reusable dashboards for vehicle status, connectivity, location, and health information.",
+          "Role-aware presentation of fleet data for different operational workflows.",
+          "Charts and map views for current and historical telemetry context."
         ],
-        techStack: ["React", "Redux Toolkit", "ApexCharts", "Leaflet", "Framer Motion", "MUI"],
+        techStack: ["React", "TypeScript", "Redux Toolkit", "ApexCharts", "Leaflet", "Material UI"],
         isInternalProject: true
       },
       {
         id: 2,
-        title: "High-Performance Logistics GIS Engine",
-        organization: "OCTRION GmbH",
-        description: "Enterprise fleet GIS platform for real-time telemetry tracking, route analysis, and spatial heatmaps.",
-        architectureDescription: "React / Redux Toolkit | Leaflet GIS | ApexCharts | Redux Saga | Framer Motion",
-        architectureImpact: "Replaced manual route tracking with automated spatial insights and configurable heatmap analysis.",
+        title: "Fleet Mapping & Route Analysis",
+        organization: "OCTRION / KOCO",
+        description: "Mapping workflows for live vehicle tracking, geofencing, heatmaps, and route analysis.",
+        architectureDescription: "React | TypeScript | Redux Toolkit | Leaflet | AG Grid | ApexCharts",
+        architectureImpact: "Connected fleet location data with interactive maps and analysis views for operational decision-making.",
         features: [
-          "Live GPS Tracking: Interactive map for the entire fleet with unit-specific drill-downs and real-time filtering.",
-          "Dual-Mode Heatmap: GIS engine supporting Deep and Smart scans with configurable density thresholds and tour-based filtering.",
-          "Multi-Telemetry Dashboard: Centralized view for fuel levels, energy fill, and working hours tailored to vehicle type."
+          "Interactive vehicle tracking with filtering and drill-down workflows.",
+          "Geofence, heatmap, and route-analysis views built around operational fleet data.",
+          "Data grids and charts that connect map context with vehicle details."
         ],
-        techStack: ["React", "Redux Toolkit", "Leaflet GIS", "ApexCharts", "Framer Motion", "Redux Saga"],
+        techStack: ["React", "TypeScript", "Redux Toolkit", "Leaflet", "AG Grid", "ApexCharts"],
         isInternalProject: true
       },
       {
         id: 3,
-        title: "Fleet Maintenance & Lifecycle Platform",
+        title: "Service & Fleet Administration Platform",
         organization: "OCTRION GmbH",
-        description: "Mission-critical platform for fleet health monitoring, digital service management, and asset lifecycle orchestration.",
-        architectureDescription: ".NET 9.0 Web APIs | React 19 | Syncfusion | MUI DataGrid Pro | PostgreSQL | OData",
-        architectureImpact: "Digitized paper-based maintenance into structured workflows with real-time health visibility for operators and service centers.",
+        description: "Modular service and administration workflows for fleet data, maintenance context, and operational reporting.",
+        architectureDescription: "React 19 | TypeScript | Module Federation | Syncfusion EJ2 | .NET 9 | OData | PostgreSQL",
+        architectureImpact: "Connected React microfrontends with type-safe .NET API features for consistent service and administration workflows.",
         features: [
-          "Service Dashboard: Multi-column health indicators across 11 telemetry points with automatic critical alert sorting.",
-          "Digital Ticket Lifecycle: End-to-end service request management with automated nearest service center assignment.",
-          "Fleet Administration: Configurable reporting tables, real-time error counts, and multi-tenant role management."
+          "Shared microfrontend foundations, UI components, and logging capabilities.",
+          "Data-intensive grids and forms for service and administration tasks.",
+          "OData API features with Entity Framework Core and PostgreSQL persistence."
         ],
-        techStack: ["React 19", ".NET 9.0", "Syncfusion", "MUI DataGrid Pro", "PostgreSQL", "OData", "JWT"],
+        techStack: ["React 19", "TypeScript", "Module Federation", "Syncfusion EJ2", ".NET 9", "OData", "Entity Framework Core", "PostgreSQL"],
         isInternalProject: true
       },
       {
         id: 4,
-        title: "Enterprise AI Data Classification Platform",
+        title: "Data Classification Interface",
         organization: "OCTRION GmbH",
-        description: "High-throughput labeling platform for AI training sets using advanced drag-and-drop orchestration.",
-        architectureDescription: "react-beautiful-dnd | Redux Saga | Framer Motion | Fragment Memoization",
-        architectureImpact: "Accelerated AI training cycles through high-performance data labeling and parallel orchestration.",
+        description: "An interactive React interface for reviewing and organizing hierarchical classification data.",
+        architectureDescription: "React | Redux | Material UI | Drag-and-drop interactions",
+        architectureImpact: "Made complex classification workflows easier to navigate through structured interaction patterns and focused feedback.",
         features: [
-          "High-Performance DnD: Zero-latency orchestration of massive datasets using optimized state transitions.",
-          "Confidence Feedback: Real-time visual indicators for AI classification shifts during user interaction.",
-          "Virtualized Hierarchies: Instant rendering and interaction for deeply nested hierarchical data structures."
+          "Drag-and-drop workflows for organizing classification data.",
+          "Clear status and feedback states during user interaction.",
+          "Structured rendering for nested data and repeated review tasks."
         ],
-        techStack: ["React 19", "Redux", "react-beautiful-dnd", "Framer Motion", "MUI"],
+        techStack: ["React", "Redux", "Material UI", "Drag and Drop"],
         isInternalProject: true
       },
       {
         id: 5,
-        title: "Adaptive Identity & Access Governance",
-        organization: "OCTRION GmbH",
-        description: "Secure MFA-driven Identity Provider with stateless session management and device fingerprinting for anti-fraud.",
-        architectureDescription: "Symfony PHP | JWT + 2FA | Hybrid Fingerprinting | Doctrine ORM",
-        architectureImpact: "Hardened security for large-scale user profiles, reducing fraudulent session attempts via device fingerprinting.",
+        title: "Authentication & Access Control",
+        organization: "OCTRION / KOCO",
+        description: "Authentication and authorization workflows supporting fleet, telematics, and administration applications.",
+        architectureDescription: "PHP | Symfony | OAuth 2.0 | JWT | Email OTP | Doctrine MongoDB ODM | MongoDB",
+        architectureImpact: "Provided consistent authentication and authorization across React applications and PHP/Symfony services.",
         features: [
-          "Hybrid Fingerprinting: Reliably detects identity duplication across anonymous and incognito browser sessions.",
-          "Multi-Tab Sync: Dual-TTL heartbeat system synchronized across tabs to prevent session hijacking.",
-          "Automated Auditing: High-volume processing of daily authentication events for regulatory compliance logs."
+          "OAuth 2.0 and JWT-based authentication and authorization flows.",
+          "Email-based two-factor authentication using one-time passwords.",
+          "Document persistence with Doctrine MongoDB ODM and MongoDB."
         ],
-        techStack: ["Symfony", "JWT", "FingerprintJS", "Google 2FA", "PostgreSQL", "Doctrine ORM"],
+        techStack: ["PHP", "Symfony", "OAuth 2.0", "JWT", "Email OTP", "Doctrine MongoDB ODM", "MongoDB"],
         isInternalProject: true
       }
     ]
@@ -221,13 +221,12 @@ export const portfolioData: {
         period: "01/2026 - 04/2026",
         location: "Darmstadt, Deutschland",
         description: [
-          "Verbesserung der API-Antwortzeiten durch strategisches Redis-Caching und OData-Optimierung.",
-          "Architektur eines modularen Micro-Frontend-Systems mit React 19 und Vite zur Optimierung von Build- und Deployment-Workflows.",
-          "Entwicklung von Hochleistungs-.NET 9.0-APIs für Unternehmens-Telemetriedaten mit durchgehend niedrigen Latenzzeiten.",
-          "Aufbau robuster ereignisgesteuerter Workflows mit RabbitMQ für zuverlässige Hintergrundaufgaben.",
-          "Durchsetzung vollständiger Full-Stack-Typsicherheit in mehreren Modulen mit TypeScript und C#."
+          "Konzipierte modulare Microfrontend-Anwendungen mit React 19, TypeScript, Vite, Module Federation und Syncfusion EJ2 einschließlich gemeinsamer UI- und Logging-Bibliotheken.",
+          "Entwickelte OData-API-Funktionen mit C#/.NET 9, Entity Framework Core und PostgreSQL und pflegte typsichere Verträge zu React-Anwendungen.",
+          "Implementierte asynchrone Verarbeitung und ereignisgesteuerte Kommunikation mit RabbitMQ, Redis und .NET Hosted Services.",
+          "Entwarf datenintensive Oberflächen mit TanStack Query, TanStack Form, Datengittern, Karten und Visualisierungen für Flotten- und Telematikprozesse."
         ],
-        techStack: ["React 19", "Vite", ".NET 9.0", "C#", "TypeScript", "Micro-frontends", "RabbitMQ", "PostgreSQL", "Redis"]
+        techStack: ["React 19", "TypeScript", "Vite", "Module Federation", "Syncfusion EJ2", "C#", ".NET 9", "OData", "Entity Framework Core", "PostgreSQL", "RabbitMQ", "Redis"]
       },
       {
         id: 2,
@@ -235,73 +234,74 @@ export const portfolioData: {
         company: "OCTRION GmbH (formerly KOCO Solutions)",
         period: "01/2023 - 12/2025",
         location: "Darmstadt, Deutschland",
-        techStack: ["React 18", "TypeScript", "Material UI", "Redux Toolkit", "Symfony (PHP)", "Ag-Grid", "ApexCharts", "Leaflet GIS", "Docker"],
+        techStack: ["React 18", "TypeScript", "Material UI", "Redux Toolkit", "PHP", "Symfony", "Doctrine MongoDB ODM", "MongoDB", "AG Grid", "ApexCharts", "Leaflet", "Docker"],
         description: [
-          "Pflegte ein dynamisches Frontend mit React 18, Material UI und Redux Toolkit für effizientes State-Management und UI-Konsistenz.",
-          "Arbeitete am Symfony (PHP)-Backend mit Doctrine ORM zur Datenpersistenz und Unterstützung von RESTful-API-Diensten.",
-          "Verwaltete sichere Authentifizierungs- und Zugriffsabläufe mit OAuth2, JWT und Google 2FA.",
-          "Arbeitete mit fortgeschrittenen Datenvisualisierungs- und Kartierungstools, darunter Ag-Grid, ApexCharts und Leaflet GIS.",
-          "Nutzte Docker-basierte Containerisierung mit Nginx und RabbitMQ für stabile und konsistente Entwicklungsumgebungen."
+          "Lieferte React-18- und TypeScript-Anwendungen mit Material UI und Redux Toolkit für Flotten-, Telematik-, Service-, Analyse- und Administrationsprozesse.",
+          "Entwickelte und pflegte PHP/Symfony-Services mit Doctrine MongoDB ODM und MongoDB für Dokumentpersistenz und integrierte REST-APIs.",
+          "Implementierte sichere Authentifizierung und Autorisierung mit OAuth 2.0, JWT und E-Mail-basierter Zwei-Faktor-Authentifizierung (OTP).",
+          "Entwickelte Live-Fahrzeugverfolgung, Geofencing, Heatmaps und Routenanalysen mit Leaflet, AG Grid und ApexCharts.",
+          "Unterstützte Docker/Nginx-Umgebungen, CI/CD-Workflows, automatisierte Tests und die Behebung von Produktionsproblemen."
         ]
       },
       {
         id: 3,
         role: "Frontend-Entwickler (Werkstudent)",
-        company: "Vedioboost GmbH",
-        period: "08/2021 - 08/2022",
+        company: "Videoboost",
+        period: "08/2021 - 09/2022",
         location: "Darmstadt, Deutschland",
-        techStack: ["React", "TypeScript", "Next.js", "Material UI", "SCSS", "GitHub"],
+        techStack: ["React", "TypeScript", "Next.js", "Material UI", "HTML", "SCSS", "CSS", "GitHub"],
         description: [
-          "Entwickelte eine Webanwendung in React (TypeScript), baute wiederverwendbare Komponenten und verwaltete den Anwendungszustand.",
-          "Verbesserte User Interface Design und User Experience in wichtigen Anwendungsabläufen.",
-          "Implementierte neue Funktionen und verfeinerte bestehende Funktionalitäten basierend auf Produktanforderungen.",
-          "Arbeitete mit ReactJS, TypeScript, Next.js, HTML, SCSS, CSS, Material UI und GitHub."
+          "Erweiterte eine React- und TypeScript-Webanwendung mit Next.js, Material UI, SCSS, HTML und CSS.",
+          "Lieferte neue Funktionen, refaktorierte bestehende Komponenten und behob Frontend-Fehler.",
+          "Verbesserte die UI-Konsistenz und die allgemeine Benutzererfahrung."
         ]
       },
       {
         id: 4,
-        role: "Frontend-Entwickler - Praktikum",
-        company: "Jomigo Gmbh",
+        role: "Frontend-Entwickler (Praktikant)",
+        company: "Jomigo",
         period: "06/2021 - 08/2021",
         location: "Berlin, Deutschland",
         description: [
-          "Implementierung neuer Funktionen auf der Unternehmenswebsite.",
-          "Identifizierung und Behebung von Frontend-Fehlern zur Verbesserung der Stabilität.",
-          "Konfiguration von Autorisierungs-Cookies für das Benutzersitzungsmanagement."
+          "Lieferte neue Funktionen für die Unternehmenswebsite und behob Frontend-Fehler.",
+          "Ergänzte Cookie-basierte Authentifizierung und Sitzungsverwaltung."
         ],
-        techStack: ["Frontend Development", "Bug Fixing", "Authorization"]
+        techStack: ["React", "JavaScript", "Cookie-Authentifizierung", "Sitzungsverwaltung"]
       },
       {
         id: 5,
-        role: "Webentwickler - Praktikum",
+        role: "Webentwickler (Praktikant)",
         company: "Next Web Lines, Web and Design Solutions",
         period: "06/2016 - 08/2016",
         location: "Islamabad, Pakistan",
         description: [
-          "Arbeit mit React, JavaScript, HTML, SCSS, CSS, GitHub und MongoDB."
+          "Entwickelte Webfunktionen mit React, JavaScript, HTML, SCSS/CSS, Git und MongoDB."
         ],
-        techStack: ["React", "JavaScript", "MongoDB", "SCSS"]
+        techStack: ["React", "JavaScript", "HTML", "SCSS/CSS", "Git", "MongoDB"]
       }
     ],
     skills: [
-      { id: 1, name: "React 19", category: "Application Layer", iconName: "FaReact", tier: "Primary", proficiency: "Expert", yearsOfExperience: 5, usageContext: "Kern-Framework für Hochleistungs-Micro-Frontends." },
-      { id: 2, name: "Next.js", category: "Application Layer", iconName: "SiNextdotjs", tier: "Primary", proficiency: "Expert", yearsOfExperience: 4, usageContext: "SSR/ISR für SEO-kritische Unternehmensanwendungen." },
-      { id: 3, name: "TypeScript", category: "Application Layer", iconName: "SiTypescript", tier: "Primary", proficiency: "Expert", yearsOfExperience: 5, usageContext: "Strikte Typisierung über Full-Stack-Architekturen hinweg." },
-      { id: 4, name: "Redux Toolkit", category: "Application Layer", iconName: "SiRedux", tier: "Supporting", proficiency: "Expert", yearsOfExperience: 4, usageContext: "Komplexe globale Zustands-Orchestrierung." },
-      { id: 5, name: "Tailwind", category: "Application Layer", iconName: "SiTailwindcss", tier: "Supporting", proficiency: "Expert", yearsOfExperience: 3, usageContext: "Schnelle UI-Entwicklung mit Utility-First-CSS." },
-      { id: 6, name: "Material UI", category: "Application Layer", iconName: "SiMui", tier: "Specialized", proficiency: "Expert", yearsOfExperience: 4, usageContext: "Custom Theme Engineering und Komponentenbibliotheken." },
-      { id: 7, name: "Framer Motion", category: "Application Layer", iconName: "SiFramer", tier: "Specialized", proficiency: "Expert", yearsOfExperience: 2, usageContext: "High-End-Produktionsanimationen." },
-      { id: 8, name: "C#", category: "Backend & APIs", iconName: "SiCsharp", tier: "Primary", proficiency: "Expert", yearsOfExperience: 8, usageContext: "Hauptsprache für robuste Enterprise-Backends." },
-      { id: 9, name: ".NET 9.0", category: "Backend & APIs", iconName: "SiDotnet", tier: "Primary", proficiency: "Expert", yearsOfExperience: 6, usageContext: "Architektur von skalierbaren Web-APIs und Services." },
-      { id: 10, name: "Symfony", category: "Backend & APIs", iconName: "SiSymfony", tier: "Supporting", proficiency: "Advanced", yearsOfExperience: 3, usageContext: "PHP-basierte Enterprise-Service-Entwicklung." },
-      { id: 11, name: "PostgreSQL", category: "Data & Messaging", iconName: "SiPostgresql", tier: "Primary", proficiency: "Expert", yearsOfExperience: 5, usageContext: "Relationale Modellierung und Performance-Tuning." },
-      { id: 12, name: "RabbitMQ", category: "Data & Messaging", iconName: "SiRabbitmq", tier: "Primary", proficiency: "Advanced", yearsOfExperience: 3, usageContext: "Nachrichtengesteuerte asynchrone Architekturen." },
-      { id: 13, name: "Redis", category: "Data & Messaging", iconName: "SiRedis", tier: "Supporting", proficiency: "Advanced", yearsOfExperience: 3, usageContext: "Verteiltes Caching und Echtzeit-Sperren." },
-      { id: 14, name: "Syncfusion", category: "Application Layer", iconName: "Syncfusion", tier: "Specialized", proficiency: "Expert", yearsOfExperience: 3, usageContext: "Komplexe Enterprise-Datengitter und Diagramme." },
-      { id: 15, name: "Leaflet GIS", category: "Application Layer", iconName: "SiLeaflet", tier: "Specialized", proficiency: "Advanced", yearsOfExperience: 3, usageContext: "Benutzerdefinierte interaktive Kartenlösungen." },
-      { id: 16, name: "Docker", category: "Infrastructure", iconName: "FaDocker", tier: "Primary", proficiency: "Advanced", yearsOfExperience: 4, usageContext: "Containerisierung und lokale Entwicklungs-Orchestrierung." },
-      { id: 17, name: "Nginx", category: "Infrastructure", iconName: "SiNginx", tier: "Supporting", proficiency: "Advanced", yearsOfExperience: 3, usageContext: "Reverse Proxying und Lastverteilung." },
-      { id: 18, name: "Git/GitHub", category: "Infrastructure", iconName: "FaGitAlt", tier: "Primary", proficiency: "Expert", yearsOfExperience: 8, usageContext: "CI/CD und kollaborative Entwicklungs-Workflows." }
+      { id: 1, name: "React 18/19", category: "Application Layer", iconName: "FaReact", tier: "Primary", usageContext: "Produktive Oberflächen, wiederverwendbare Komponentensysteme und Microfrontends." },
+      { id: 2, name: "TypeScript", category: "Application Layer", iconName: "SiTypescript", tier: "Primary", usageContext: "Typsichere Frontend-Architektur und Verträge mit Backend-APIs." },
+      { id: 3, name: "JavaScript", category: "Application Layer", iconName: "FaJs", tier: "Primary", usageContext: "Kernsprache für Frontend-Anwendungen und Webfunktionen." },
+      { id: 4, name: "Redux Toolkit", category: "Application Layer", iconName: "SiRedux", tier: "Primary", usageContext: "Clientseitiges State-Management für komplexe Flotten- und Administrationsprozesse." },
+      { id: 5, name: "TanStack Query & Form", category: "Application Layer", iconName: "FaReact", tier: "Supporting", usageContext: "Server-State, Datenabruf, Caching und Formularprozesse." },
+      { id: 6, name: "Vite & Module Federation", category: "Application Layer", iconName: "SiVite", tier: "Supporting", usageContext: "Modulare React-19-Microfrontends." },
+      { id: 7, name: "Material UI", category: "Application Layer", iconName: "SiMui", tier: "Supporting", usageContext: "Wiederverwendbare Oberflächen, Theming und Enterprise-Workflows." },
+      { id: 8, name: "Next.js", category: "Application Layer", iconName: "SiNextdotjs", tier: "Supporting", usageContext: "React-Anwendungsentwicklung während der Tätigkeit bei Videoboost." },
+      { id: 9, name: "Syncfusion EJ2", category: "Application Layer", iconName: "Syncfusion", tier: "Supporting", usageContext: "Datenintensive Grids und Enterprise-UI-Komponenten." },
+      { id: 10, name: "Leaflet, AG Grid & ApexCharts", category: "Application Layer", iconName: "SiLeaflet", tier: "Specialized", usageContext: "Tracking, Geofencing, Heatmaps, Routenanalyse und Visualisierung." },
+      { id: 11, name: "PHP & Symfony", category: "Backend & APIs", iconName: "SiSymfony", tier: "Primary", usageContext: "REST-Services und Backend-Workflows für React-Anwendungen." },
+      { id: 12, name: "Doctrine MongoDB ODM", category: "Backend & APIs", iconName: "SiMongodb", tier: "Primary", usageContext: "Dokumentpersistenz für PHP/Symfony-Services." },
+      { id: 13, name: "C# & .NET 9", category: "Backend & APIs", iconName: "SiCsharp", tier: "Supporting", usageContext: "OData-API-Funktionen, Hosted Services und typsichere React-Integration." },
+      { id: 14, name: "Entity Framework Core", category: "Backend & APIs", iconName: "SiDotnet", tier: "Supporting", usageContext: "PostgreSQL-Persistenz für .NET-API-Funktionen." },
+      { id: 15, name: "REST & OData APIs", category: "Backend & APIs", iconName: "SiDotnet", tier: "Primary", usageContext: "API-Integration und Backend-Funktionen mit PHP und .NET." },
+      { id: 16, name: "MongoDB", category: "Data & Messaging", iconName: "SiMongodb", tier: "Primary", usageContext: "Dokumentenspeicherung für Flotten- und Telematikservices." },
+      { id: 17, name: "PostgreSQL", category: "Data & Messaging", iconName: "SiPostgresql", tier: "Supporting", usageContext: "Relationale Persistenz für .NET-Services." },
+      { id: 18, name: "RabbitMQ", category: "Data & Messaging", iconName: "SiRabbitmq", tier: "Supporting", usageContext: "Asynchrone und ereignisgesteuerte Verarbeitung." },
+      { id: 19, name: "Redis", category: "Data & Messaging", iconName: "SiRedis", tier: "Supporting", usageContext: "Caching und Unterstützung von Hintergrundverarbeitung." },
+      { id: 20, name: "Git & CI/CD", category: "Infrastructure", iconName: "FaGitAlt", tier: "Primary", usageContext: "Kollaborative Auslieferung, automatisierte Workflows und Produktionssupport." },
+      { id: 21, name: "Docker & Nginx", category: "Infrastructure", iconName: "FaDocker", tier: "Supporting", usageContext: "Konsistente Entwicklungs- und Deployment-Umgebungen." }
     ],
     education: [
       {
@@ -325,7 +325,7 @@ export const portfolioData: {
         id: 2,
         degree: "Bachelor in Software Engineering",
         institution: "Bahria University Islamabad",
-        period: "09/2012 - 09/2016",
+        period: "09/2012 - 07/2016",
         location: "Islamabad, Pakistan",
         focus: "Softwaredesign & -architektur, Formale Methoden, Echtzeitsysteme",
         description: "Abschluss mit CGPA 3,06/4,00. 134 Credit Hours absolviert mit Kernkompetenz in High-Concurrency-Systemen und Architekturmustern.",
@@ -335,77 +335,77 @@ export const portfolioData: {
     projects: [
       {
         id: 1,
-        title: "Fahrzeug-Cockpit & Live-Telemetrie-Dashboard",
-        organization: "OCTRION GmbH",
-        description: "Echtzeit-Telemetrie-Cockpit für diverse Fahrzeugflotten mit bedingtem Widget-Rendering und rollenbasierter Zugriffskontrolle.",
-        architectureDescription: "React / Redux Toolkit | ApexCharts | Leaflet | Framer Motion",
-        architectureImpact: "Konsolidierung heterogener Telemetriedaten in einer adaptiven Oberfläche für eine einheitliche Betriebsübersicht über alle Fahrzeugtypen.",
+        title: "Flottentelematik & Fahrzeug-Cockpit",
+        organization: "OCTRION / KOCO",
+        description: "Eine datenintensive Flottenoberfläche für Fahrzeugstatus, Telemetrie und rollenbezogene Betriebsansichten.",
+        architectureDescription: "React | TypeScript | Redux Toolkit | ApexCharts | Leaflet | Material UI",
+        architectureImpact: "Führte fahrzeugspezifische Telemetrie in wiederverwendbaren Dashboards für die tägliche Flottenüberwachung zusammen.",
         features: [
-          "Adaptives Widget-Raster: Dynamisches Rendering spezifischer Telemetrie (Kraftstoff, Batterie, Hydraulik) nach Fahrzeugtyp.",
-          "Live-Telemetriekarten: Echtzeit-Status für Konnektivität, GPS und Gesundheit mit Rot/Gelb/Grün-Indikatoren.",
-          "ApexCharts Sparklines: Hochleistungsdiagramme für Kilometerstand, Verbrauch und Füllstände mit Signalhistorie."
+          "Wiederverwendbare Dashboards für Fahrzeugstatus, Konnektivität, Standort und Zustandsinformationen.",
+          "Rollenbezogene Darstellung von Flottendaten für unterschiedliche Betriebsprozesse.",
+          "Diagramm- und Kartenansichten für aktuellen und historischen Telemetriekontext."
         ],
-        techStack: ["React", "Redux Toolkit", "ApexCharts", "Leaflet", "Framer Motion", "MUI"],
+        techStack: ["React", "TypeScript", "Redux Toolkit", "ApexCharts", "Leaflet", "Material UI"],
         isInternalProject: true
       },
       {
         id: 2,
-        title: "Logistik-GIS-Engine für Hochleistung",
-        organization: "OCTRION GmbH",
-        description: "Unternehmens-GIS-Plattform für Echtzeit-Telemetrie-Tracking, Routenanalyse und räumliche Heatmaps.",
-        architectureDescription: "React / Redux Toolkit | Leaflet GIS | ApexCharts | Redux Saga | Framer Motion",
-        architectureImpact: "Ersetzte manuelles Routen-Tracking durch automatisierte räumliche Einblicke und konfigurierbare Heatmap-Analysen.",
+        title: "Flottenkartierung & Routenanalyse",
+        organization: "OCTRION / KOCO",
+        description: "Kartenprozesse für Live-Fahrzeugverfolgung, Geofencing, Heatmaps und Routenanalyse.",
+        architectureDescription: "React | TypeScript | Redux Toolkit | Leaflet | AG Grid | ApexCharts",
+        architectureImpact: "Verband Flottenstandortdaten mit interaktiven Karten und Analyseansichten für operative Entscheidungen.",
         features: [
-          "Live-GPS-Tracking: Interaktive Karte für die gesamte Flotte mit einheiten-spezifischem Drill-down und Echtzeit-Filtern.",
-          "Dual-Mode Heatmap: GIS-Engine für Deep- und Smart-Scans mit konfigurierbaren Schwellenwerten und Tour-Filtern.",
-          "Multi-Telemetrie-Dashboard: Zentralisierte Ansicht für Füllstände und Betriebsstunden, angepasst an den Fahrzeugtyp."
+          "Interaktive Fahrzeugverfolgung mit Filtern und Drill-down-Prozessen.",
+          "Geofence-, Heatmap- und Routenanalyseansichten auf Basis operativer Flottendaten.",
+          "Datengitter und Diagramme, die Kartenkontext mit Fahrzeugdetails verbinden."
         ],
-        techStack: ["React", "Redux Toolkit", "Leaflet GIS", "ApexCharts", "Framer Motion", "Redux Saga"],
+        techStack: ["React", "TypeScript", "Redux Toolkit", "Leaflet", "AG Grid", "ApexCharts"],
         isInternalProject: true
       },
       {
         id: 3,
-        title: "Flottenwartungs- & Lebenszyklus-Plattform",
+        title: "Service- & Flottenadministrationsplattform",
         organization: "OCTRION GmbH",
-        description: "Geschäftskritische Plattform für Flottengesundheits-Monitoring, digitales Servicemanagement und Asset-Lebenszyklus.",
-        architectureDescription: ".NET 9.0 Web APIs | React 19 | Syncfusion | MUI DataGrid Pro | PostgreSQL | OData",
-        architectureImpact: "Digitalisierung papierbasierter Wartung in strukturierte Workflows mit Echtzeit-Gesundheitsübersicht.",
+        description: "Modulare Service- und Administrationsprozesse für Flottendaten, Wartungskontext und operative Berichte.",
+        architectureDescription: "React 19 | TypeScript | Module Federation | Syncfusion EJ2 | .NET 9 | OData | PostgreSQL",
+        architectureImpact: "Verband React-Microfrontends mit typsicheren .NET-API-Funktionen für konsistente Service- und Administrationsprozesse.",
         features: [
-          "Service-Dashboard: Gesundheitsindikatoren über 11 Telemetrie-Spalten mit automatischer Priorisierung kritischer Alarme.",
-          "Digitaler Ticket-Lebenszyklus: End-to-End-Servicemanagement mit automatischer Zuweisung des nächsten Servicezentrums.",
-          "Flottenverwaltung: Konfigurierbare Berichte, Echtzeit-Fehlerzähler und mandantenfähige Rollenverwaltung."
+          "Gemeinsame Microfrontend-Grundlagen, UI-Komponenten und Logging-Funktionen.",
+          "Datenintensive Grids und Formulare für Service- und Administrationsaufgaben.",
+          "OData-API-Funktionen mit Entity Framework Core und PostgreSQL-Persistenz."
         ],
-        techStack: ["React 19", ".NET 9.0", "Syncfusion", "MUI DataGrid Pro", "PostgreSQL", "OData", "JWT"],
+        techStack: ["React 19", "TypeScript", "Module Federation", "Syncfusion EJ2", ".NET 9", "OData", "Entity Framework Core", "PostgreSQL"],
         isInternalProject: true
       },
       {
         id: 4,
-        title: "KI-Datenklassifizierungsplattform für Unternehmen",
+        title: "Datenklassifizierungsoberfläche",
         organization: "OCTRION GmbH",
-        description: "Hochdurchsatz-Labeling-Plattform für KI-Trainingssätze mit fortschrittlicher Drag-and-Drop-Orchestrierung.",
-        architectureDescription: "react-beautiful-dnd | Redux Saga | Framer Motion | Fragment Memoization",
-        architectureImpact: "Beschleunigung von KI-Trainingszyklen durch Hochleistungs-Datenlabeling und parallele Orchestrierung.",
+        description: "Eine interaktive React-Oberfläche zum Prüfen und Organisieren hierarchischer Klassifizierungsdaten.",
+        architectureDescription: "React | Redux | Material UI | Drag-and-drop-Interaktionen",
+        architectureImpact: "Vereinfachte komplexe Klassifizierungsprozesse durch strukturierte Interaktionsmuster und fokussiertes Feedback.",
         features: [
-          "Hochleistungs-DnD: Latenzfreie Orchestrierung massiver Datensätze durch optimierte Zustandsübergänge.",
-          "Konfidenz-Feedback: Visuelle Echtzeit-Indikatoren für KI-Klassifizierungsänderungen während der Interaktion.",
-          "Virtualisierte Hierarchien: Sofortiges Rendering und Interaktion für tief verschachtelte hierarchische Daten."
+          "Drag-and-drop-Prozesse zum Organisieren von Klassifizierungsdaten.",
+          "Klare Status- und Feedbackzustände während der Benutzerinteraktion.",
+          "Strukturierte Darstellung verschachtelter Daten und wiederkehrender Prüfaufgaben."
         ],
-        techStack: ["React 19", "Redux", "react-beautiful-dnd", "Framer Motion", "MUI"],
+        techStack: ["React", "Redux", "Material UI", "Drag and Drop"],
         isInternalProject: true
       },
       {
         id: 5,
-        title: "Adaptive Identitäts- & Zugriffssteuerung",
-        organization: "OCTRION GmbH",
-        description: "Sicherer MFA-basierter Identity Provider mit zustandslosem Session-Management und Anti-Fraud-Fingerprinting.",
-        architectureDescription: "Symfony PHP | JWT + 2FA | Hybrid Fingerprinting | Doctrine ORM",
-        architectureImpact: "Stärkung der Sicherheit für Profile im großen Maßstab und Reduzierung von Betrugsversuchen.",
+        title: "Authentifizierung & Zugriffskontrolle",
+        organization: "OCTRION / KOCO",
+        description: "Authentifizierungs- und Autorisierungsprozesse für Flotten-, Telematik- und Administrationsanwendungen.",
+        architectureDescription: "PHP | Symfony | OAuth 2.0 | JWT | E-Mail-OTP | Doctrine MongoDB ODM | MongoDB",
+        architectureImpact: "Schuf konsistente Authentifizierung und Autorisierung über React-Anwendungen und PHP/Symfony-Services hinweg.",
         features: [
-          "Hybrides Fingerprinting: Zuverlässige Erkennung von Identitätsduplikaten über anonyme Browser-Sitzungen.",
-          "Multi-Tab-Synchronisation: Dual-TTL-Heartbeat-System zur Verhinderung von Session-Hijacking über mehrere Tabs.",
-          "Automatisierte Audits: Hochvolumige Verarbeitung von Authentifizierungs-Events für Compliance-Logs."
+          "OAuth-2.0- und JWT-basierte Authentifizierungs- und Autorisierungsabläufe.",
+          "E-Mail-basierte Zwei-Faktor-Authentifizierung mit Einmalpasswörtern.",
+          "Dokumentpersistenz mit Doctrine MongoDB ODM und MongoDB."
         ],
-        techStack: ["Symfony", "JWT", "FingerprintJS", "Google 2FA", "PostgreSQL", "Doctrine ORM"],
+        techStack: ["PHP", "Symfony", "OAuth 2.0", "JWT", "E-Mail-OTP", "Doctrine MongoDB ODM", "MongoDB"],
         isInternalProject: true
       }
     ]

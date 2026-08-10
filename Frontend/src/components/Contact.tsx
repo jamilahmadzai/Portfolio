@@ -82,7 +82,7 @@ export const Contact = () => {
       await sendMessage(formData);
       setSnackOpen(true);
       setFormData({ name: "", email: "", subject: "", message: "" });
-    } catch (error) {
+    } catch {
       setSnackError(true);
     } finally {
       setIsSubmitting(false);
@@ -416,7 +416,7 @@ export const Contact = () => {
                       <Button
                         variant="outlined"
                         startIcon={<LinkedInIcon />}
-                        href="https://www.linkedin.com/in/jamilurehman-ahmadzai"
+                        href="https://www.linkedin.com/in/jamil-ahmadzai/"
                         target="_blank"
                         rel="noopener noreferrer"
                         sx={{

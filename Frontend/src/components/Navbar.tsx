@@ -327,7 +327,7 @@ export const Navbar = () => {
               {/* LinkedIn */}
               <IconButton
                 size="small"
-                href="https://linkedin.com/in/jamil-ur-rehman-ahmadzai-8424081b1/"
+                href="https://www.linkedin.com/in/jamil-ahmadzai/"
                 target="_blank"
                 rel="noopener noreferrer"
                 sx={{
@@ -477,7 +477,7 @@ export const Navbar = () => {
               <FaGithub size={20} />
             </IconButton>
             <IconButton
-              href="https://linkedin.com/in/jamil-ur-rehman-ahmadzai-8424081b1/"
+              href="https://www.linkedin.com/in/jamil-ahmadzai/"
               target="_blank"
               rel="noopener noreferrer"
               sx={{

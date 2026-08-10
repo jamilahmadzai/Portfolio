@@ -9,12 +9,12 @@
   },
   "hero": {
     "greeting": "Hallo, ich bin Jamil Ur Rehman Ahmadzai",
-    "title": "Fullstack",
-    "titleHighlight": "Entwickler",
-    "description": "Entwicklung hochperformanter React 19 Frontends und skalierbarer .NET 9 Backend-Systeme.",
+    "title": "Full-Stack",
+    "titleHighlight": "Software Engineer",
+    "description": "Entwicklung von React- und TypeScript-Anwendungen sowie Backend-Services mit PHP/Symfony, MongoDB und .NET.",
     "contactButton": "Kontaktieren",
     "downloadCV": "Lebenslauf herunterladen",
-    "stackTooltip": "Mein primärer Entwicklungs-Stack"
+    "stackTooltip": "Mein primärer Engineering-Stack"
   },
   "experience": {
     "title": "Berufserfahrung",
@@ -22,16 +22,17 @@
     "year_other": "Jahre",
     "month_one": "Monat",
     "month_other": "Monate",
-    "subtitle": "Über 4 Jahre Erfahrung in der Entwicklung skalierbarer Full-Stack-Anwendungen",
-    "view_full_cv": "Vollständigen Lebenslauf ansehen →"
+    "subtitle": "Über 4 Jahre Erfahrung mit produktiven Frontend- und Full-Stack-Systemen",
+    "view_full_cv": "Full-Stack-Lebenslauf herunterladen →",
+    "view_frontend_cv": "Frontend-Lebenslauf herunterladen →"
   },
   "skills": {
     "title": "Technische Fähigkeiten",
-    "subtitle": "Technologien, mit denen ich arbeite"
+    "subtitle": "Nachweislich in produktiven Projekten eingesetzte Technologien"
   },
   "projects": {
     "title": "Ausgewählte Projekte",
-    "subtitle": "Skalierbare Systeme in Produktionsumgebungen",
+    "subtitle": "Ausgewählte Produktivarbeit in Flotten-, Telematik-, Service-, Daten- und Zugriffsprozessen",
     "internalProject": "Enterprise-Plattform",
     "features": "Wichtige technische Lösungen",
     "techStack": "Kerninfrastruktur",

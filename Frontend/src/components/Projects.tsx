@@ -50,7 +50,7 @@ export const Projects = () => {
       try {
         const data = await getProjects(i18n.language);
         setProjects(data);
-      } catch (error) {
+      } catch {
         // Failed silently
       }
     };

@@ -39,19 +39,21 @@ const TypingCode = ({ isDark }: { isDark: boolean }) => {
     { text: "\n    public string ", color: colors.keyword },
     { text: "Name", color: colors.property },
     { text: " { get; set; } = ", color: colors.plain },
-    { text: '"Jamil Ur Rehman"', color: colors.string },
+    { text: '"Jamil Ur Rehman Ahmadzai"', color: colors.string },
     { text: ";", color: colors.plain },
     { text: "\n    public string ", color: colors.keyword },
     { text: "Role", color: colors.property },
     { text: " { get; set; } = ", color: colors.plain },
-    { text: '"Fullstack Developer"', color: colors.string },
+    { text: '"Full-Stack Software Engineer"', color: colors.string },
     { text: ";", color: colors.plain },
     { text: "\n    public string[] ", color: colors.keyword },
     { text: "Stack", color: colors.property },
     { text: " = { ", color: colors.plain },
-    { text: '"React 19"', color: colors.string },
+    { text: '"React + TypeScript"', color: colors.string },
     { text: ", ", color: colors.plain },
-    { text: '".NET 9.0"', color: colors.string },
+    { text: '"PHP/Symfony"', color: colors.string },
+    { text: ", ", color: colors.plain },
+    { text: '".NET"', color: colors.string },
     { text: " };", color: colors.plain },
     { text: "\n}", color: colors.plain },
   ];
@@ -123,8 +125,8 @@ export const Hero = () => {
 
   const handleDownloadCV = async () => {
     try {
-      await downloadResume();
-    } catch (e) {
+      await downloadResume("fullStack");
+    } catch {
       // Failed silently
     }
   };
@@ -444,7 +446,7 @@ export const Hero = () => {
                         animation: "pulse 2s infinite",
                       }}
                     />
-                    React 19 + .NET 9
+                    React + TypeScript + PHP/Symfony + .NET
                   </Typography>
                 </motion.div>
               </Tooltip>
