@@ -63,8 +63,16 @@
     "emailInputLabel": "E-Mail-Adresse",
     "subjectLabel": "Ich melde mich bezüglich...",
     "messageLabel": "Ihre Nachricht",
-    "sendButton": "Nachricht senden",
-    "successMessage": "Nachricht erfolgreich gesendet!",
-    "errorMessage": "Fehler beim Senden der Nachricht. Bitte versuchen Sie es erneut."
+    "formTitle": "E-Mail verfassen",
+    "formDescription": "Füllen Sie das Formular aus und prüfen und senden Sie die Nachricht anschließend in Ihrer E-Mail-App.",
+    "allFieldsRequired": "Alle Felder sind erforderlich. Diese Website speichert oder versendet keine Daten.",
+    "sendButton": "In E-Mail-App öffnen",
+    "copyMessageButton": "Nachricht kopieren",
+    "draftReadyMessage": "Ihre E-Mail-App sollte sich mit einem vorbereiteten Entwurf öffnen. Prüfen Sie ihn und klicken Sie auf Senden.",
+    "copyMessageSuccess": "E-Mail-Nachricht kopiert. Fügen Sie sie in Ihre bevorzugte E-Mail-App ein.",
+    "copyMessageError": "Die Nachricht konnte nicht kopiert werden. Bitte verwenden Sie stattdessen den E-Mail-Link.",
+    "emailGreeting": "Hallo Jamil,",
+    "emailFrom": "Von",
+    "subjectPrefix": "Betreff"
   }
 }

@@ -33,7 +33,6 @@ import AccessTimeIcon from "@mui/icons-material/AccessTime";
 import FiberManualRecordIcon from "@mui/icons-material/FiberManualRecord";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 
-import { sendMessage } from "../services/api";
 import { useTranslation } from "react-i18next";
 
 const EMAIL = "jura.ahmadzai@gmail.com";
@@ -48,10 +47,9 @@ const subjectOptions = [
 
 export const Contact = () => {
   const { t } = useTranslation();
-  const [snackOpen, setSnackOpen] = useState(false);
-  const [snackError, setSnackError] = useState(false);
+  const [notice, setNotice] = useState<"draft" | "copied" | null>(null);
+  const [copyError, setCopyError] = useState(false);
   const [copied, setCopied] = useState(false);
-  const [isSubmitting, setIsSubmitting] = useState(false);
   const theme = useTheme();
   const isDark = theme.palette.mode === "dark";
 
@@ -75,17 +73,39 @@ export const Contact = () => {
     setFormData({ ...formData, subject: e.target.value });
   };
 
-  const handleSubmit = async (event: React.FormEvent) => {
+  const buildEmailBody = () =>
+    [
+      t("contact.emailGreeting"),
+      "",
+      formData.message,
+      "",
+      `${t("contact.emailFrom")}:`,
+      `${formData.name} <${formData.email}>`,
+    ].join("\n");
+
+  const buildMailtoUrl = () => {
+    const subject = `[Portfolio] ${formData.subject}`;
+    return `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(buildEmailBody())}`;
+  };
+
+  const handleSubmit = (event: React.FormEvent) => {
     event.preventDefault();
-    setIsSubmitting(true);
+    window.location.href = buildMailtoUrl();
+    setNotice("draft");
+  };
+
+  const handleCopyMessage = async () => {
+    const draft = [
+      `${t("contact.subjectPrefix")}: [Portfolio] ${formData.subject}`,
+      "",
+      buildEmailBody(),
+    ].join("\n");
+
     try {
-      await sendMessage(formData);
-      setSnackOpen(true);
-      setFormData({ name: "", email: "", subject: "", message: "" });
+      await navigator.clipboard.writeText(draft);
+      setNotice("copied");
     } catch {
-      setSnackError(true);
-    } finally {
-      setIsSubmitting(false);
+      setCopyError(true);
     }
   };
 
@@ -500,10 +520,10 @@ export const Contact = () => {
                         mb: 0.5,
                       }}
                     >
-                      Send a Message
+                      {t("contact.formTitle")}
                     </Typography>
                     <Typography variant="body2" color="text.secondary">
-                      I'll reply within 24–48 hours.
+                      {t("contact.formDescription")}
                     </Typography>
                   </Box>
 
@@ -583,44 +603,81 @@ export const Contact = () => {
                           color="text.secondary"
                           sx={{ fontStyle: "italic" }}
                         >
-                          All fields are required
+                          {t("contact.allFieldsRequired")}
                         </Typography>
-                        <Button
-                          type="submit"
-                          variant="contained"
-                          size="large"
-                          disabled={isSubmitting}
-                          endIcon={<ArrowForwardIcon />}
+                        <Box
                           sx={{
-                            px: 4,
-                            py: 1.5,
-                            fontWeight: 700,
-                            fontSize: "0.95rem",
-                            textTransform: "none",
-                            borderRadius: "14px",
-                            background: isDark
-                              ? `linear-gradient(135deg, ${accentColor} 0%, #8b5cf6 100%)`
-                              : "linear-gradient(135deg, #0f172a 0%, #334155 100%)",
-                            boxShadow: isDark
-                              ? `0 8px 24px -4px ${alpha(accentColor, 0.4)}`
-                              : "0 8px 24px -4px rgba(15, 23, 42, 0.35)",
-                            transition: "all 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
-                            "& .MuiButton-endIcon": {
-                              transition: "transform 0.3s",
-                            },
-                            "&:hover": {
-                              transform: "translateY(-2px)",
-                              boxShadow: isDark
-                                ? `0 14px 32px -6px ${alpha(accentColor, 0.5)}`
-                                : "0 14px 32px -6px rgba(15, 23, 42, 0.45)",
-                              "& .MuiButton-endIcon": {
-                                transform: "translateX(4px)",
-                              },
-                            },
+                            display: "flex",
+                            flexDirection: { xs: "column", sm: "row" },
+                            gap: 1.5,
+                            justifyContent: { xs: "stretch", sm: "flex-end" },
+                            width: { xs: "100%", sm: "auto" },
                           }}
                         >
-                          {isSubmitting ? "Sending…" : t("contact.sendButton")}
-                        </Button>
+                          <Button
+                            type="button"
+                            variant="outlined"
+                            size="large"
+                            startIcon={<ContentCopyIcon />}
+                            onClick={handleCopyMessage}
+                            disabled={
+                              !formData.name.trim() ||
+                              !formData.email.trim() ||
+                              !formData.subject ||
+                              !formData.message.trim()
+                            }
+                            sx={{
+                              px: 2.5,
+                              py: 1.5,
+                              fontWeight: 700,
+                              fontSize: "0.9rem",
+                              textTransform: "none",
+                              borderRadius: "14px",
+                              borderColor: alpha(accentColor, 0.45),
+                              color: accentColor,
+                              width: { xs: "100%", sm: "auto" },
+                            }}
+                          >
+                            {t("contact.copyMessageButton")}
+                          </Button>
+                          <Button
+                            type="submit"
+                            variant="contained"
+                            size="large"
+                            endIcon={<ArrowForwardIcon />}
+                            sx={{
+                              px: 3,
+                              py: 1.5,
+                              fontWeight: 700,
+                              fontSize: "0.9rem",
+                              textTransform: "none",
+                              borderRadius: "14px",
+                              background: isDark
+                                ? `linear-gradient(135deg, ${accentColor} 0%, #8b5cf6 100%)`
+                                : "linear-gradient(135deg, #0f172a 0%, #334155 100%)",
+                              boxShadow: isDark
+                                ? `0 8px 24px -4px ${alpha(accentColor, 0.4)}`
+                                : "0 8px 24px -4px rgba(15, 23, 42, 0.35)",
+                              transition:
+                                "all 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+                              width: { xs: "100%", sm: "auto" },
+                              "& .MuiButton-endIcon": {
+                                transition: "transform 0.3s",
+                              },
+                              "&:hover": {
+                                transform: "translateY(-2px)",
+                                boxShadow: isDark
+                                  ? `0 14px 32px -6px ${alpha(accentColor, 0.5)}`
+                                  : "0 14px 32px -6px rgba(15, 23, 42, 0.45)",
+                                "& .MuiButton-endIcon": {
+                                  transform: "translateX(4px)",
+                                },
+                              },
+                            }}
+                          >
+                            {t("contact.sendButton")}
+                          </Button>
+                        </Box>
                       </Box>
                     </Grid>
                   </Grid>
@@ -631,15 +688,15 @@ export const Contact = () => {
         </motion.div>
       </Container>
 
-      {/* Success Toast */}
+      {/* Email draft / copy confirmation */}
       <Snackbar
-        open={snackOpen}
+        open={notice !== null}
         autoHideDuration={6000}
-        onClose={() => setSnackOpen(false)}
+        onClose={() => setNotice(null)}
         anchorOrigin={{ vertical: "bottom", horizontal: "center" }}
       >
         <Alert
-          onClose={() => setSnackOpen(false)}
+          onClose={() => setNotice(null)}
           severity="success"
           variant="filled"
           sx={{
@@ -648,24 +705,26 @@ export const Contact = () => {
             boxShadow: "0 10px 30px rgba(34,197,94,0.25)",
           }}
         >
-          {t("contact.successMessage")}
+          {notice === "copied"
+            ? t("contact.copyMessageSuccess")
+            : t("contact.draftReadyMessage")}
         </Alert>
       </Snackbar>
 
-      {/* Error Toast */}
+      {/* Clipboard error */}
       <Snackbar
-        open={snackError}
+        open={copyError}
         autoHideDuration={6000}
-        onClose={() => setSnackError(false)}
+        onClose={() => setCopyError(false)}
         anchorOrigin={{ vertical: "bottom", horizontal: "center" }}
       >
         <Alert
-          onClose={() => setSnackError(false)}
+          onClose={() => setCopyError(false)}
           severity="error"
           variant="filled"
           sx={{ borderRadius: "14px", fontWeight: 700 }}
         >
-          {t("contact.errorMessage")}
+          {t("contact.copyMessageError")}
         </Alert>
       </Snackbar>
     </Box>

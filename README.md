@@ -26,8 +26,9 @@ The `Backend/` directory contains the archived .NET 9 API, database migrations, 
 - English and German content
 - Dark and light themes
 - Full-stack and frontend CV downloads
+- Backend-free contact form that prepares an email draft and offers a copy fallback
 
-The visible contact form is currently a UI demonstration and does not transmit messages. Use the email or LinkedIn links on the site for contact.
+The contact form does not store or transmit visitor data. It opens a pre-filled draft in the visitor's email application, where the visitor reviews and sends the message. A copy-message fallback and direct email/LinkedIn links are also available.
 
 ## Local development
 

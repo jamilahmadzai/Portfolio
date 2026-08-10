@@ -30,13 +30,6 @@ export interface EducationData {
   relevantModules?: string[];
 }
 
-export interface ContactMessage {
-  name: string;
-  email: string;
-  subject: string;
-  message: string;
-}
-
 export interface ProjectData {
   id: number;
   title: string;
@@ -71,12 +64,6 @@ export const getSkills = async (lang?: string): Promise<SkillData[]> => {
 
 export const getEducation = async (lang?: string): Promise<EducationData[]> => {
   return getLocalizedData(lang).education;
-};
-
-export const sendMessage = async (data: ContactMessage): Promise<void> => {
-  // Mock successful submission for static frontend
-  console.log("Contact form submitted (Mock):", data);
-  return new Promise((resolve) => setTimeout(resolve, 1000));
 };
 
 export type ResumeVariant = "fullStack" | "frontend";
