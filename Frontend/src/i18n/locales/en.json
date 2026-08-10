@@ -63,8 +63,16 @@
     "emailInputLabel": "Email Address",
     "subjectLabel": "I'm reaching out about...",
     "messageLabel": "Your Message",
-    "sendButton": "Send Message",
-    "successMessage": "Message sent successfully!",
-    "errorMessage": "Failed to send message. Please try again."
+    "formTitle": "Write an Email",
+    "formDescription": "Complete the form, then review and send it in your email app.",
+    "allFieldsRequired": "All fields are required. Nothing is stored or sent by this website.",
+    "sendButton": "Continue in Email App",
+    "copyMessageButton": "Copy Message",
+    "draftReadyMessage": "Your email app should open with a prepared draft. Review it and press Send.",
+    "copyMessageSuccess": "Email message copied. Paste it into your preferred email app.",
+    "copyMessageError": "The message could not be copied. Please use the email link instead.",
+    "emailGreeting": "Hello Jamil,",
+    "emailFrom": "From",
+    "subjectPrefix": "Subject"
   }
 }

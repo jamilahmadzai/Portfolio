@@ -131,12 +131,17 @@ export const Navbar = () => {
                 WebkitBackgroundClip: "text",
                 WebkitTextFillColor: "transparent",
                 flexShrink: 0,
-                mr: 5,
+                mr: { xs: 1, md: 5 },
                 userSelect: "none",
                 whiteSpace: "nowrap",
               }}
             >
-              Jamil Ur Rehman Ahmadzai
+              <Box component="span" sx={{ display: { xs: "inline", sm: "none" } }}>
+                Jamil
+              </Box>
+              <Box component="span" sx={{ display: { xs: "none", sm: "inline" } }}>
+                Jamil Ur Rehman Ahmadzai
+              </Box>
             </Typography>
 
             {/* ── Desktop Nav Links ── */}
@@ -356,6 +361,7 @@ export const Navbar = () => {
                 gap: 0.5,
               }}
             >
+              <LanguageSwitcher />
               <IconButton
                 onClick={toggleColorMode}
                 size="small"
