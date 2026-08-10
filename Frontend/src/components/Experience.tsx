@@ -20,7 +20,12 @@ import {
   TimelineOppositeContent,
 } from "@mui/lab";
 import { motion } from "framer-motion";
-import { getExperience, downloadResume, type ExperienceData } from "../services/api";
+import {
+  getExperience,
+  downloadResume,
+  type ExperienceData,
+  type ResumeVariant,
+} from "../services/api";
 import { useTranslation } from "react-i18next";
 import BusinessIcon from "@mui/icons-material/Business";
 import LocationOnIcon from "@mui/icons-material/LocationOn";
@@ -54,7 +59,7 @@ export const Experience = () => {
         parts[1].toLowerCase().includes("present") ||
         parts[1].toLowerCase().includes("heute");
       const endDate = isPresent ? new Date() : parseDate(parts[1]);
-      let totalMonths =
+      const totalMonths =
         (endDate.getFullYear() - startDate.getFullYear()) * 12 +
         (endDate.getMonth() - startDate.getMonth()) +
         1;
@@ -76,10 +81,10 @@ export const Experience = () => {
     }
   };
 
-  const handleDownloadCV = async () => {
+  const handleDownloadCV = async (variant: ResumeVariant) => {
     try {
-      await downloadResume();
-    } catch (e) {
+      await downloadResume(variant);
+    } catch {
       // Failed silently
     }
   };
@@ -97,7 +102,7 @@ export const Experience = () => {
           return getStart(b.period).getTime() - getStart(a.period).getTime();
         });
         setExperiences(sorted);
-      } catch (error) {
+      } catch {
         // Failed silently
       }
     };
@@ -507,11 +512,27 @@ export const Experience = () => {
             })}
           </Timeline>
 
-          <Box sx={{ mt: 10, textAlign: "center" }}>
-            <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
+          <Stack
+            direction={{ xs: "column", sm: "row" }}
+            spacing={3}
+            justifyContent="center"
+            alignItems="center"
+            sx={{ mt: 10 }}
+          >
+            {(
+              [
+                ["fullStack", "experience.view_full_cv"],
+                ["frontend", "experience.view_frontend_cv"],
+              ] as const
+            ).map(([variant, label]) => (
+              <motion.div
+                key={variant}
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+              >
               <Typography
                 component="button"
-                onClick={handleDownloadCV}
+                onClick={() => handleDownloadCV(variant)}
                 sx={{
                   background: "none",
                   border: "none",
@@ -530,7 +551,7 @@ export const Experience = () => {
                   fontFamily: "inherit",
                 }}
               >
-                {t("experience.view_full_cv")}
+                {t(label)}
                 <Box
                   component="span"
                   sx={{
@@ -541,8 +562,9 @@ export const Experience = () => {
                   }}
                 />
               </Typography>
-            </motion.div>
-          </Box>
+              </motion.div>
+            ))}
+          </Stack>
         </motion.div>
       </Container>
 

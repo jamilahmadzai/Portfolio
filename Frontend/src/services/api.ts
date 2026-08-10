@@ -15,9 +15,7 @@ export interface SkillData {
   name: string;
   category: string;
   iconName: string;
-  proficiency?: string;
   tier?: string;
-  yearsOfExperience?: number;
   usageContext?: string;
 }
 
@@ -81,10 +79,26 @@ export const sendMessage = async (data: ContactMessage): Promise<void> => {
   return new Promise((resolve) => setTimeout(resolve, 1000));
 };
 
-export const downloadResume = async (): Promise<void> => {
+export type ResumeVariant = "fullStack" | "frontend";
+
+const resumeFiles: Record<ResumeVariant, { href: string; filename: string }> = {
+  fullStack: {
+    href: "/cv/Jamil_Ur_Rehman_CV.pdf",
+    filename: "Jamil_Ur_Rehman_Ahmadzai_Full_Stack_CV.pdf",
+  },
+  frontend: {
+    href: "/cv/Jamil_Ur_Rehman_Frontend_CV.pdf",
+    filename: "Jamil_Ur_Rehman_Ahmadzai_Frontend_CV.pdf",
+  },
+};
+
+export const downloadResume = async (
+  variant: ResumeVariant = "fullStack",
+): Promise<void> => {
+  const resume = resumeFiles[variant];
   const link = document.createElement("a");
-  link.href = "/cv/Jamil_Ur_Rehman_CV.pdf";
-  link.download = "Jamil_Ur_Rehman_CV.pdf";
+  link.href = resume.href;
+  link.download = resume.filename;
   document.body.appendChild(link);
   link.click();
   document.body.removeChild(link);

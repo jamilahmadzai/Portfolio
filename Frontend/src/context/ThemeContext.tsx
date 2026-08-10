@@ -13,6 +13,8 @@ const ColorModeContext = createContext<ThemeContextType>({
   mode: "dark",
 });
 
+// The hook intentionally lives with its provider so the public theme API stays together.
+// eslint-disable-next-line react-refresh/only-export-components
 export const useColorMode = () => useContext(ColorModeContext);
 
 export const ColorModeProvider: React.FC<{ children: React.ReactNode }> = ({

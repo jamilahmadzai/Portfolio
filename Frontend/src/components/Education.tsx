@@ -39,7 +39,7 @@ export const Education = () => {
           return b.period.split("-")[0].localeCompare(a.period.split("-")[0]);
         });
         setEducation(sortedData);
-      } catch (error) {
+      } catch {
         // Failed silently
       }
     };
